@@ -8,3 +8,13 @@
 *.synctex.gz
 *.toc
 /main.pdf
+__pycache__/
+
+# Microdatos y archivos locales
+*.rds
+*.dta
+*.sav
+*.pkl
+*.zip
+build/
+Literatura/pdf/

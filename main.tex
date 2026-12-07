@@ -1,24 +1,26 @@
-\documentclass[12pt,a4paper]{article}
+\documentclass[11pt,a4paper]{article}
 \input{Paper/configuracion}
-
-% Datos de la portada. Completar la autoría y la fecha al cerrar la edición.
-\newcommand{\reportseries}{Informes sobre la Productividad en Colombia}
-\newcommand{\reportseriesdesc}{Evidencia para entender y fomentar la productividad}
-\newcommand{\reportnumber}{Borrador de trabajo}
-\newcommand{\reporttitle}{Productividad laboral en Colombia y Estados Unidos}
-\newcommand{\reportsubtitle}{Una comparación por rama de actividad}
-\newcommand{\reportauthor}{}
-\newcommand{\reportcenter}{Centro Javeriano de Competitividad}
-\newcommand{\reportaffiliation}{\reportcenter\\Pontificia Universidad Javeriana}
-\newcommand{\reportdate}{Diciembre de 2026}
-\hypersetup{pdftitle={\reporttitle},pdfauthor={\reportauthor},pdfsubject={\reportseries}}
-
+\usepackage{lmodern}
+\ifdefined\pdfmapfile\pdfmapfile{+lm.map}\fi
+\renewcommand{\reporttitle}{Colombia frente a Estados Unidos: la brecha de productividad laboral por actividad económica}
+\renewcommand{\reportsubtitle}{2010--2025}
+\renewcommand{\reportauthor}{Centro Javeriano de Competitividad}
+\renewcommand{\reportaffiliation}{Pontificia Universidad Javeriana}
+\renewcommand{\reportdate}{6 de diciembre de 2026}
+\renewcommand{\reportnumber}{Borrador de trabajo}
+\hypersetup{pdftitle={Colombia frente a Estados Unidos: brecha de productividad laboral},pdfauthor={Centro Javeriano de Competitividad}}
 \begin{document}
 \hypersetup{pageanchor=false}
 \input{Paper/sections/Portada}
 \hypersetup{pageanchor=true}
-\input{Paper/sections/ResumenEjecutivo}
-\input{Paper/sections/Cuerpo}
-\input{Paper/sections/Referencias}
+\input{Paper/sections/colvsusa/S1_Introduccion}
+\input{Paper/sections/colvsusa/S2_Literatura}
+\input{Paper/sections/colvsusa/S3_Datos}
+\input{Paper/sections/colvsusa/S4_Brecha}
+\input{Paper/sections/colvsusa/S5_Estructura}
+\input{Paper/sections/colvsusa/S6_Trayectoria}
+\input{Paper/sections/colvsusa/S7_Conclusiones}
+\clearpage
+\input{Paper/sections/colvsusa/Referencias}
 \input{Paper/sections/NotaIA}
 \end{document}
