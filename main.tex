@@ -1,14 +1,24 @@
-\documentclass{article}
-\usepackage{graphicx} % Required for inserting images
+\documentclass[12pt,a4paper]{article}
+\input{Paper/configuracion}
 
-\title{CJC - Productividad laboral en Colombia y Estados Unidos}
-\author{oliverpardo }
-\date{December 2026}
+% Datos de la portada. Completar la autoría y la fecha al cerrar la edición.
+\newcommand{\reportseries}{Informes sobre la Productividad en Colombia}
+\newcommand{\reportseriesdesc}{Evidencia para entender y fomentar la productividad}
+\newcommand{\reportnumber}{Borrador de trabajo}
+\newcommand{\reporttitle}{Productividad laboral en Colombia y Estados Unidos}
+\newcommand{\reportsubtitle}{Una comparación por rama de actividad}
+\newcommand{\reportauthor}{}
+\newcommand{\reportcenter}{Centro Javeriano de Competitividad}
+\newcommand{\reportaffiliation}{\reportcenter\\Pontificia Universidad Javeriana}
+\newcommand{\reportdate}{Diciembre de 2026}
+\hypersetup{pdftitle={\reporttitle},pdfauthor={\reportauthor},pdfsubject={\reportseries}}
 
 \begin{document}
-
-\maketitle
-
-\section{Introduction}
-
+\hypersetup{pageanchor=false}
+\input{Paper/sections/Portada}
+\hypersetup{pageanchor=true}
+\input{Paper/sections/ResumenEjecutivo}
+\input{Paper/sections/Cuerpo}
+\input{Paper/sections/Referencias}
+\input{Paper/sections/NotaIA}
 \end{document}
